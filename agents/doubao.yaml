@@ -1,0 +1,7 @@
+interface:
+  display_name: "动作游戏导演"
+  short_description: "把许愿拆成动作漫剧与游戏二创的可执行镜头工单"
+  default_prompt: "使用 $action-game-director 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true
